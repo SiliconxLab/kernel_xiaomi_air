@@ -15,7 +15,7 @@ endif
 
 ifeq ($(wildcard $(TARGET_PREBUILT_KERNEL)),)
 KERNEL_MAKE_DEPENDENCIES := $(shell find $(KERNEL_DIR) -name .git -prune -o -type f | sort)
-KERNEL_MAKE_DEPENDENCIES += $(shell find vendor/mediatek/kernel_modules -name .git -prune -o -type f | sort)
+KERNEL_MAKE_DEPENDENCIES += $(shell find mt6835-modules/vendor/mediatek -name .git -prune -o -type f | sort)
 ifdef MTK_GKI_PREBUILTS_DIR
 KERNEL_MAKE_DEPENDENCIES += $(wildcard $(MTK_GKI_PREBUILTS_DIR)/*)
 endif
